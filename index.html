@@ -54,17 +54,16 @@ import {
 } from 'lucide-react';
 
 // --- Konfigurasi Firebase ---
-const firebaseConfig = typeof __firebase_config !== 'undefined' 
-  ? JSON.parse(__firebase_config) 
-  : {
-      apiKey: "AIzaSyBiEWqdYX8zOjRwv4Mo1DRlFcSLsG8OhlQ",
-      authDomain: "gudangatk.firebaseapp.com",
-      projectId: "gudangatk",
-      storageBucket: "gudangatk.firebasestorage.app",
-      messagingSenderId: "274324790135",
-      appId: "1:274324790135:web:8b67b0c39524d2cf2cdf72"
-    };
-
+const firebaseConfig = {
+  apiKey: "AIzaSyBiEWqdYX8zOjRwv4Mo1DRlFcSLsG8OhlQ",
+  authDomain: "gudangatk.firebaseapp.com",
+  databaseURL: "https://gudangatk-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "gudangatk",
+  storageBucket: "gudangatk.firebasestorage.app",
+  messagingSenderId: "274324790135",
+  appId: "1:274324790135:web:8b67b0c39524d2cf2cdf72",
+  measurementId: "G-KCYZG0ZZGR"
+};
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
